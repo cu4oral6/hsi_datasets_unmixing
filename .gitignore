@@ -2,3 +2,5 @@
 **/.DS_Store
 .vscode/
 
+# Too large for routine repository pushes; keep only notes/HDR/metadata in git.
+BerlinUrbGrad2009/raw/*.bsq
