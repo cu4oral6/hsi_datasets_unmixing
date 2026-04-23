@@ -1,0 +1,8 @@
+0 Unlabeled
+1 Roof
+2 Street
+3 Path
+4 Grass
+5 Trees
+6 Water
+7 Shadow

@@ -1,0 +1,59 @@
+{
+  "image_shape": [
+    1280,
+    307
+  ],
+  "label_source": "dctest.project",
+  "coordinate_convention": "1-based inclusive MultiSpec row/column coordinates converted to 0-based numpy indexing",
+  "classes": [
+    {
+      "id": 1,
+      "name": "Roof",
+      "fields": 38,
+      "project_pixels": 3834,
+      "mask_pixels": 3834
+    },
+    {
+      "id": 2,
+      "name": "Street",
+      "fields": 4,
+      "project_pixels": 416,
+      "mask_pixels": 416
+    },
+    {
+      "id": 3,
+      "name": "Path",
+      "fields": 5,
+      "project_pixels": 175,
+      "mask_pixels": 175
+    },
+    {
+      "id": 4,
+      "name": "Grass",
+      "fields": 3,
+      "project_pixels": 1928,
+      "mask_pixels": 1928
+    },
+    {
+      "id": 5,
+      "name": "Trees",
+      "fields": 3,
+      "project_pixels": 405,
+      "mask_pixels": 405
+    },
+    {
+      "id": 6,
+      "name": "Water",
+      "fields": 3,
+      "project_pixels": 1224,
+      "mask_pixels": 1224
+    },
+    {
+      "id": 7,
+      "name": "Shadow",
+      "fields": 4,
+      "project_pixels": 97,
+      "mask_pixels": 97
+    }
+  ]
+}
